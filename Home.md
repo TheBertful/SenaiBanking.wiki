@@ -8,4 +8,6 @@
 
 [Tipos de Investimento](https://blog.magnetis.com.br/tipos-de-investimentos/)
 
+[Cálculo de Rendimento] (https://economia.uol.com.br/financas-pessoais/noticias/redacao/2018/08/14/como-calcular-rendimento-real-de-investimento.htm)
+
 ## UML
