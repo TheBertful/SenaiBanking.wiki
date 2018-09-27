@@ -1,5 +1,3 @@
-# Knowledge Base
-
 ## Banking
 
 [Contas Contábeis](http://www.portaldecontabilidade.com.br/guia/contascontabeis.htm)
