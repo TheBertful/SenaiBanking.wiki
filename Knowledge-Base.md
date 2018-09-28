@@ -10,4 +10,8 @@
 
 [Link Taxas de cobrança](https://verios.com.br/blog/taxa-de-administracao-custos-investir/#ftoc-heading-15)
 
+[Tipos de Empréstimo pessoal](https://www.portaldoemprestimo.com/tipos-de-emprestimo-pessoal/)
+
+[Tipos de Empréstimo 2](https://blog.mobills.com.br/diferentes-tipos-de-emprestimos/)
+
 ## UML
